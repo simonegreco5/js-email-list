@@ -5,14 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
+    <!-- sezione google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <!-- sezione bootstrap -->
      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- sezione css -->
+     <link rel="stylesheet" href="./style.css">
 </head>
-<body>
+<body class="bg-success-subtle">
+
+    <div class="container bg-dark rounded-5">
+
+        <!-- TITOLO -->
+        <h1 class="text-center mt-5 display-1 text-success fw-bold">EMAIL GENERETOR</h1>
+        <div class="text-center text-white h6 text-decoration-underline">!!! responsible use is recommended !!!</div>
+        <div class="text-center text-warning h6 fw-bold">USAGE TIME : 30 MINUTES</div>
 
 
-    
-    
+        <!-- LISTA DELLE EMAIL GENERATE -->
+        <ul id="list" class="list-group">
+            <!-- add email with JS -->
+        </ul>
+
+        <!-- BOTTONE PER GENERARE L'EMAIL -->
+        <div class="d-grid gap-2 col-6 mx-auto">
+           <button id="bottone" class="btn btn-danger m-5" type="button"> -> GENERATE <- </button>
+        </div>
+
+    </div>
 
     <script src="./script.js"></script>
 </body>
